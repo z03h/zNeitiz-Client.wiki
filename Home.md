@@ -4,24 +4,24 @@ Most examples are using [ref](https://github.com/z03h/zNeitiz-Client/blob/main/e
 
 ![ref](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref.png "ref")
 
-## /images/particles
-![/images/particles](https://github.com/z03h/zNeitiz-Client/blob/main/examples/particles.gif "particles")
+## /image/particles
+![/image/particles](https://github.com/z03h/zNeitiz-Client/blob/main/examples/particles.gif "particles")
 
-## /images/dust
-![/images/dust](https://github.com/z03h/zNeitiz-Client/blob/main/examples/dust.gif "dust")
+## /image/dust
+![/image/dust](https://github.com/z03h/zNeitiz-Client/blob/main/examples/dust.gif "dust")
 
-## /images/explode
-![/images/explode](https://github.com/z03h/zNeitiz-Client/blob/main/examples/explode.gif "explode")
+## /image/explode
+![/image/explode](https://github.com/z03h/zNeitiz-Client/blob/main/examples/explode.gif "explode")
 
-## /images/sand
-![/images/sand](https://github.com/z03h/zNeitiz-Client/blob/main/examples/sand.gif "sand")
+## /image/sand
+![/image/sand](https://github.com/z03h/zNeitiz-Client/blob/main/examples/sand.gif "sand")
 
-## /images/replace_colors
+## /image/replace_colors
 Using colors `(0, 0, 0), (255, 255, 255), (255, 0, 0)`
 
-![/images/replace_colors](https://github.com/z03h/zNeitiz-Client/blob/main/examples/replace_colors.png "replace_colors")
+![/image/replace_colors](https://github.com/z03h/zNeitiz-Client/blob/main/examples/replace_colors.png "replace_colors")
 
-## /images/merge_colors
+## /image/merge_colors
 using [ref](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref.png) as `destination` and [ref2](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref2.png) as `source`
 
-![/images/merge_colors](https://github.com/z03h/zNeitiz-Client/blob/main/examples/merge_colors.png "merge_colors")
+![/image/merge_colors](https://github.com/z03h/zNeitiz-Client/blob/main/examples/merge_colors.png "merge_colors")
