@@ -14,13 +14,10 @@ Most examples are using [ref](https://github.com/z03h/zNeitiz-Client/blob/main/e
 ![/images/explode](https://github.com/z03h/zNeitiz-Client/blob/main/examples/explode.gif "explode")
 
 ## /images/sand
-![/images/particles](https://github.com/z03h/zNeitiz-Client/blob/main/examples/particles.gif "particles")
-
-## /images/sand
 ![/images/sand](https://github.com/z03h/zNeitiz-Client/blob/main/examples/sand.gif "sand")
 
 ## /images/replace_colors
-Used colors `(0, 0, 0), (255, 255, 255), (255, 0, 0)`
+Using colors `(0, 0, 0), (255, 255, 255), (255, 0, 0)`
 
 ![/images/replace_colors](https://github.com/z03h/zNeitiz-Client/blob/main/examples/replace_colors.png "replace_colors")
 
