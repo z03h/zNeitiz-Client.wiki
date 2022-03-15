@@ -1,4 +1,8 @@
-Some examples of image endpoints
+# Some examples of image endpoints
+
+Most examples are using [ref](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref.png) for the image url.
+
+![ref](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref.png "ref")
 
 ## /images/particles
 ![/images/particles](https://github.com/z03h/zNeitiz-Client/blob/main/examples/particles.gif "particles")
