@@ -25,3 +25,10 @@ Using colors `(0, 0, 0), (255, 255, 255), (255, 0, 0)`
 using [ref](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref.png) as `destination` and [ref2](https://github.com/z03h/zNeitiz-Client/blob/main/examples/ref2.png) as `source`
 
 ![/image/merge_colors](https://github.com/z03h/zNeitiz-Client/blob/main/examples/merge_colors.png "merge_colors")
+
+## /image/runescape
+using text `cyan:slide:hello there`
+
+[See RuneScape wiki](https://oldschoolrunescape.fandom.com/wiki/Chat_Interface#Chat_effects) for formatting.
+
+![/image/runescape](https://github.com/z03h/zNeitiz-Client/blob/main/examples/runescape.gif "runescape")
